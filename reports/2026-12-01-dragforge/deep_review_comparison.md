@@ -2,6 +2,14 @@
 
 DragForgeは、画面を見てマウスをドラッグするAIを評価した研究です。始点と終点が正しくても、途中で迷路の壁に当たれば失敗します。著者は実際にドラッグを動かし、その結果を採点しました。人間の査読で大きな疑問になったのは、**その点数を「ドラッグの経路を考える能力」の差として読めるか**です。[論文の解説と用語集](../2026-12-02-review-reader/README.md#2-dragforge)
 
+## 査読の日本語訳全文
+
+| 比較対象 | 邦訳全文 |
+|---|---|
+| 人間の公式査読3件 | [DEnr](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-denr)・[qtsr](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-qtsr)・[aHJ5](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-ahj5) |
+| 査読エージェントの初期査読3件 | [R1-I-001](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-r1)・[R2-I-001](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-r2)・[R3-I-001](../2026-12-02-review-reader/dragforge-reviews-ja.md#review-r3) |
+| Google Deep Review 1件 | [総評・詳細フィードバック](../2026-12-02-review-reader/dragforge-reviews-ja.md#deep-review) |
+
 ## まず読んでほしい例｜経路を考えられずに失敗したのか（表15）
 
 この実験では、AIがドラッグの途中で通る座標を指定の形式で書きます。指定の形式で最後まで書けなかった場合、その試行は途中で終わります。表15では、MiniMax M3の180試行中73試行（40.6%）で、出力が上限に達して打ち切られていました。
@@ -40,4 +48,4 @@ DragForgeは、画面を見てマウスをドラッグするAIを評価した研
 - **経路をずらすと、長さまで変わる。** 途中の各点をばらばらにずらすと、線がジグザグになって長くなります。経路が元の形から離れたために失敗したのか、線が長くなって制限に掛かったのかを調べるため、なめらかにずらす条件や失敗の内訳を提案しました。
 - **操作が上手くなくても部分点が入る。** 囲う課題では余計なものまで大きく囲うと点が入る場合があり、動く課題では何もしなくても得点が生じる場合があると指摘しました。部分点の意味を説明するよう求めています。
 
-比較には、両AIに同じ24ページの保存版を使いました。エージェントは初回査読3件、Deep Reviewは12月1日に公式APIで開始しWebで確認したMediumの1件です。上の件数は、この論文でどの指摘が重なったかを示します。[公式査読](https://openreview.net/forum?id=klB0n6oCjn)・[日本語の査読資料](../2026-12-02-review-reader/dragforge-reviews-ja.md)・[ReViewGraphの根拠箇所](comparison.md)
+比較には、両AIに同じ24ページの保存版を使いました。エージェントは初回査読3件、Deep Reviewは12月1日に公式APIで開始しWebで確認したMediumの1件です。上の件数は、この論文でどの指摘が重なったかを示します。[公式査読](https://openreview.net/forum?id=klB0n6oCjn)・[査読の日本語訳全文](../2026-12-02-review-reader/dragforge-reviews-ja.md)・[ReViewGraphの根拠箇所](comparison.md)
