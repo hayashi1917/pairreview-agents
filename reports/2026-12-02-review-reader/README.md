@@ -1,11 +1,11 @@
 # SciAuditとDragForgeの論文・査読を読み比べる
 
-論文を先に読む場合は、このページの「1. SciAudit」と「2. DragForge」まで読んでから、下の査読資料に進む。査読資料は人間の公式査読、ReViewGraph再実装の初期査読、Google Deep Reviewの順。採点やシステム間の対応判定を見ずに読みたい場合は、各資料の末尾にある比較先を開く前に、自分の印象を書き留められる。
+まずこのページで、各論文が何を比べ、何を明らかにしようとしたかを押さえます。自分で査読を比べるなら「査読ごとの日本語資料」から、違いを先につかみたいなら「比較」から読めます。
 
-| 論文 | 論文の読みどころ | 日本語の査読資料 |
-|---|---|---|
-| SciAudit | AIは科学的な誤りを自力で見つけられるか。何をもって「見つけた」と採点したか。 | [SciAuditの査読](sciaudit-reviews-ja.md) |
-| DragForge | 始点・終点が正しくても、途中の軌道が悪ければ失敗するか。モデルの失敗を何に帰属できるか。 | [DragForgeの査読](dragforge-reviews-ja.md) |
+| 論文 | 何を調べたか | 査読ごとの日本語資料 | 比較 |
+|---|---|---|---|
+| SciAudit | AIは、間違いの場所を教えてもらわずに、論文の科学的な誤りを見つけられるか。 | [SciAuditの各査読](sciaudit-reviews-ja.md) | [SciAuditの査読比較](../2026-11-12-sciaudit/comparison.md) |
+| DragForge | 画面を見て操作するAIは、マウスを押す位置だけでなく、通るべき経路も選べるか。 | [DragForgeの各査読](dragforge-reviews-ja.md) | [DragForgeの査読比較](../2026-12-01-dragforge/deep_review_comparison.md) |
 
 ## 1. SciAudit
 
